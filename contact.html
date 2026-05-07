@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TechCampus - Kontak</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- Header -->
+      <div class="header">
+        <div class="header-container">
+          <div class="brand-logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>TechCampus</span>
+          </div>
+          <div class="brand-nav">
+            <ul>
+              <li><a href="contact.html#form"><i class="fa-solid fa-user-plus"></i> Daftar</a></li>
+              <li><a href="contact.html"><i class="fa-solid fa-right-to-bracket"></i> Masuk</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="nav">
+        <div class="nav-container">
+          <ul>
+            <li><a href="index.html"><i class="fa-solid fa-house"></i> Beranda</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-circle-info"></i> Tentang</a></li>
+            <li><a href="academic.html"><i class="fa-solid fa-book"></i> Akademik</a></li>
+            <li><a href="gallery.html"><i class="fa-solid fa-images"></i> Galeri</a></li>
+            <li><a href="contact.html" class="active"><i class="fa-solid fa-envelope"></i> Kontak</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- Hero -->
+      <div class="hero">
+        <h1><i class="fa-solid fa-paper-plane pulse-icon"></i> Hubungi Kami</h1>
+        <p>Kami siap membantu menjawab pertanyaan Anda seputar pendaftaran dan informasi kampus.</p>
+      </div>
+
+      <!-- Main Content -->
+      <div class="main">
+        <div class="about-content">
+          <!-- Contact Form -->
+          <div>
+            <h2 class="section-title" id="form"><i class="fa-solid fa-pen-to-square"></i> Formulir Kontak</h2>
+            <form class="form-container slide-in">
+              <div class="form-row">
+                <div class="input-container">
+                  <label for="nama"><i class="fa-solid fa-user"></i> Nama Lengkap</label>
+                  <input id="nama" type="text" placeholder="Masukkan nama lengkap Anda" />
+                </div>
+                <div class="input-container">
+                  <label for="email"><i class="fa-solid fa-envelope"></i> Email</label>
+                  <input id="email" type="email" placeholder="contoh@email.com" />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="input-container">
+                  <label for="telepon"><i class="fa-solid fa-phone"></i> Nomor Telepon</label>
+                  <input id="telepon" type="tel" placeholder="08xxxxxxxxxx" />
+                </div>
+                <div class="input-container">
+                  <label for="subjek"><i class="fa-solid fa-tag"></i> Subjek</label>
+                  <select id="subjek">
+                    <option hidden selected>Pilih subjek</option>
+                    <option>Informasi Pendaftaran</option>
+                    <option>Informasi Beasiswa</option>
+                    <option>Informasi Program Studi</option>
+                    <option>Kerjasama</option>
+                    <option>Lainnya</option>
+                  </select>
+                </div>
+              </div>
+              <div class="input-container">
+                <label for="pesan"><i class="fa-solid fa-message"></i> Pesan</label>
+                <textarea id="pesan" placeholder="Tuliskan pesan atau pertanyaan Anda di sini..."></textarea>
+              </div>
+              <div>
+                <button type="submit" class="btn-primary">
+                  <i class="fa-solid fa-paper-plane"></i> Kirim Pesan
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Contact Info -->
+          <div>
+            <h2 class="section-title"><i class="fa-solid fa-address-book"></i> Informasi Kontak</h2>
+            <div style="display: flex; flex-direction: column; gap: 16px;">
+              <div class="card" style="padding: 20px;">
+                <h3 style="font-size: 12pt; color: #003566; margin-bottom: 8px;">
+                  <i class="fa-solid fa-location-dot"></i> Alamat
+                </h3>
+                <p style="font-size: 10pt; color: #555; line-height: 1.6;">
+                  Jl. Teknologi No. 1, Kelurahan Sanur,<br />
+                  Kecamatan Denpasar Selatan,<br />
+                  Kota Denpasar, Bali 80228
+                </p>
+              </div>
+              <div class="card" style="padding: 20px;">
+                <h3 style="font-size: 12pt; color: #003566; margin-bottom: 8px;">
+                  <i class="fa-solid fa-clock"></i> Jam Operasional
+                </h3>
+                <p style="font-size: 10pt; color: #555; line-height: 1.6;">
+                  Senin - Jumat: 08.00 - 16.00 WITA<br />
+                  Sabtu: 08.00 - 12.00 WITA<br />
+                  Minggu & Hari Libur: Tutup
+                </p>
+              </div>
+              <div class="card" style="padding: 20px;">
+                <h3 style="font-size: 12pt; color: #003566; margin-bottom: 8px;">
+                  <i class="fa-solid fa-phone-volume"></i> Kontak Langsung
+                </h3>
+                <p style="font-size: 10pt; color: #555; line-height: 1.6;">
+                  <i class="fa-solid fa-phone"></i> (0361) 123-4567<br />
+                  <i class="fa-solid fa-envelope"></i> info@techcampus.ac.id<br />
+                  <i class="fa-brands fa-whatsapp"></i> +62 812-3456-7890
+                </p>
+              </div>
+              <div class="card" style="padding: 20px;">
+                <h3 style="font-size: 12pt; color: #003566; margin-bottom: 8px;">
+                  <i class="fa-solid fa-share-nodes"></i> Media Sosial
+                </h3>
+                <p style="font-size: 14pt; display: flex; gap: 16px; margin-top: 8px;">
+                  <a href="#" style="color: #003566; transition: color 0.3s;" title="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                  </a>
+                  <a href="#" style="color: #003566; transition: color 0.3s;" title="YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                  </a>
+                  <a href="#" style="color: #003566; transition: color 0.3s;" title="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                  </a>
+                  <a href="#" style="color: #003566; transition: color 0.3s;" title="Twitter / X">
+                    <i class="fa-brands fa-x-twitter"></i>
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ Table -->
+        <div style="margin-top: 40px;">
+          <h2 class="section-title"><i class="fa-solid fa-circle-question"></i> Pertanyaan Umum (FAQ)</h2>
+          <div class="table-wrapper">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width: 40%;">Pertanyaan</th>
+                  <th>Jawaban</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Bagaimana cara mendaftar?</td>
+                  <td>Pendaftaran dilakukan secara online melalui formulir di atas atau langsung datang ke kampus.</td>
+                </tr>
+                <tr>
+                  <td>Apakah tersedia beasiswa?</td>
+                  <td>Ya, tersedia beasiswa prestasi, beasiswa kurang mampu, dan beasiswa mitra industri.</td>
+                </tr>
+                <tr>
+                  <td>Berapa lama masa studi?</td>
+                  <td>S1: 4 tahun (8 semester), D4: 4 tahun, D3: 3 tahun (6 semester).</td>
+                </tr>
+                <tr>
+                  <td>Apakah ada kelas malam?</td>
+                  <td>Untuk saat ini, perkuliahan hanya tersedia pada kelas reguler (pagi-sore).</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="footer">
+        <div class="footer-container">
+          <div>
+            <h4><i class="fa-solid fa-graduation-cap"></i> TechCampus</h4>
+            <p>Kampus teknologi terdepan yang mencetak talenta digital berkualitas untuk Indonesia dan dunia.</p>
+          </div>
+          <div>
+            <h4>Navigasi</h4>
+            <ul>
+              <li><a href="index.html">Beranda</a></li>
+              <li><a href="about.html">Tentang</a></li>
+              <li><a href="academic.html">Akademik</a></li>
+              <li><a href="gallery.html">Galeri</a></li>
+              <li><a href="contact.html">Kontak</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Kontak</h4>
+            <p><i class="fa-solid fa-location-dot"></i> Jl. Teknologi No. 1, Denpasar</p>
+            <p><i class="fa-solid fa-phone"></i> (0361) 123-4567</p>
+            <p><i class="fa-solid fa-envelope"></i> info@techcampus.ac.id</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 TechCampus. Seluruh hak cipta dilindungi.</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TechCampus - Galeri</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- Header -->
+      <div class="header">
+        <div class="header-container">
+          <div class="brand-logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>TechCampus</span>
+          </div>
+          <div class="brand-nav">
+            <ul>
+              <li><a href="contact.html#form"><i class="fa-solid fa-user-plus"></i> Daftar</a></li>
+              <li><a href="contact.html"><i class="fa-solid fa-right-to-bracket"></i> Masuk</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="nav">
+        <div class="nav-container">
+          <ul>
+            <li><a href="index.html"><i class="fa-solid fa-house"></i> Beranda</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-circle-info"></i> Tentang</a></li>
+            <li><a href="academic.html"><i class="fa-solid fa-book"></i> Akademik</a></li>
+            <li><a href="gallery.html" class="active"><i class="fa-solid fa-images"></i> Galeri</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Kontak</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- Hero -->
+      <div class="hero">
+        <h1><i class="fa-solid fa-camera pulse-icon"></i> Galeri Kampus</h1>
+        <p>Dokumentasi kegiatan, fasilitas, dan momen berharga di TechCampus.</p>
+      </div>
+
+      <!-- Main Content -->
+      <div class="main">
+        <!-- Photo Gallery -->
+        <h2 class="section-title"><i class="fa-solid fa-image"></i> Foto Kegiatan</h2>
+        <div class="gallery-grid slide-in">
+          <div class="gallery-item">
+            <!-- Sumber: https://picsum.photos - gambar bebas lisensi -->
+            <img src="https://picsum.photos/seed/lecture/400/300" alt="Suasana perkuliahan di ruang kelas modern" />
+            <div class="gallery-caption">Suasana perkuliahan di ruang kelas modern</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://picsum.photos/seed/lab/400/300" alt="Mahasiswa bekerja di laboratorium komputer" />
+            <div class="gallery-caption">Laboratorium komputer dengan fasilitas terkini</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://picsum.photos/seed/library/400/300" alt="Perpustakaan digital kampus" />
+            <div class="gallery-caption">Perpustakaan digital dengan koleksi lengkap</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://picsum.photos/seed/seminar/400/300" alt="Seminar teknologi nasional" />
+            <div class="gallery-caption">Seminar teknologi nasional bersama pakar industri</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://picsum.photos/seed/hackathon/400/300" alt="Hackathon mahasiswa" />
+            <div class="gallery-caption">Hackathon tahunan antar program studi</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://picsum.photos/seed/graduation/400/300" alt="Wisuda angkatan 2025" />
+            <div class="gallery-caption">Wisuda angkatan 2025 di auditorium utama</div>
+          </div>
+        </div>
+
+        <!-- Video Section -->
+        <div class="media-section" style="margin-top: 40px;">
+          <h2 class="section-title"><i class="fa-solid fa-film"></i> Video Dokumentasi</h2>
+          <div class="media-wrapper">
+            <div>
+              <h3><i class="fa-solid fa-play-circle"></i> Hari Teknologi 2026</h3>
+              <p style="font-size: 10pt; color: #555; margin-bottom: 10px;">
+                Dokumentasi acara Hari Teknologi TechCampus yang diselenggarakan setiap tahun.
+              </p>
+              <!-- Sumber video: W3Schools Sample (Big Buck Bunny) - lisensi Creative Commons -->
+              <video controls width="100%" style="border-radius: 8px; border: 1px solid #dadfe5;">
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+                Browser Anda tidak mendukung pemutar video.
+              </video>
+              <p style="font-size: 8pt; color: #999; margin-top: 6px;">
+                Sumber: W3Schools Sample Video (Big Buck Bunny), lisensi Creative Commons.
+              </p>
+            </div>
+            <div>
+              <h3><i class="fa-solid fa-play-circle"></i> Campus Tour Virtual</h3>
+              <p style="font-size: 10pt; color: #555; margin-bottom: 10px;">
+                Jelajahi fasilitas kampus kami melalui tur virtual ini.
+              </p>
+              <!-- Sumber video: W3Schools Sample - lisensi Creative Commons -->
+              <video controls width="100%" style="border-radius: 8px; border: 1px solid #dadfe5;">
+                <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4" />
+                Browser Anda tidak mendukung pemutar video.
+              </video>
+              <p style="font-size: 8pt; color: #999; margin-top: 6px;">
+                Sumber: W3Schools Sample Video, lisensi Creative Commons.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Audio Section -->
+        <div class="media-section" style="margin-top: 40px;">
+          <h2 class="section-title"><i class="fa-solid fa-headphones"></i> Podcast Kampus</h2>
+          <div class="media-wrapper">
+            <div class="audio-card">
+              <h3><i class="fa-solid fa-microphone"></i> Episode 1: Karir di Dunia IT</h3>
+              <p>Diskusi bersama alumni TechCampus tentang peluang karir di bidang teknologi informasi.</p>
+              <!-- Sumber audio: SoundHelix - musik bebas lisensi untuk demo -->
+              <audio controls>
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg" />
+                Browser Anda tidak mendukung pemutar audio.
+              </audio>
+              <p style="font-size: 8pt; color: #999;">
+                Sumber audio: SoundHelix.com, musik demo bebas lisensi.
+              </p>
+            </div>
+            <div class="audio-card">
+              <h3><i class="fa-solid fa-microphone"></i> Episode 2: Tips Lolos Magang</h3>
+              <p>Panduan dan tips dari dosen pembimbing untuk mempersiapkan diri menghadapi seleksi magang industri.</p>
+              <!-- Sumber audio: SoundHelix - musik bebas lisensi untuk demo -->
+              <audio controls>
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg" />
+                Browser Anda tidak mendukung pemutar audio.
+              </audio>
+              <p style="font-size: 8pt; color: #999;">
+                Sumber audio: SoundHelix.com, musik demo bebas lisensi.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="footer">
+        <div class="footer-container">
+          <div>
+            <h4><i class="fa-solid fa-graduation-cap"></i> TechCampus</h4>
+            <p>Kampus teknologi terdepan yang mencetak talenta digital berkualitas untuk Indonesia dan dunia.</p>
+          </div>
+          <div>
+            <h4>Navigasi</h4>
+            <ul>
+              <li><a href="index.html">Beranda</a></li>
+              <li><a href="about.html">Tentang</a></li>
+              <li><a href="academic.html">Akademik</a></li>
+              <li><a href="gallery.html">Galeri</a></li>
+              <li><a href="contact.html">Kontak</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Kontak</h4>
+            <p><i class="fa-solid fa-location-dot"></i> Jl. Teknologi No. 1, Denpasar</p>
+            <p><i class="fa-solid fa-phone"></i> (0361) 123-4567</p>
+            <p><i class="fa-solid fa-envelope"></i> info@techcampus.ac.id</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 TechCampus. Seluruh hak cipta dilindungi.</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
